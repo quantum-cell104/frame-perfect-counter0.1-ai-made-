@@ -8,7 +8,6 @@
 	"version": "v1.0.0",
 	"developer": "yourname",
 	"description": "Adds a button to the level page that scans the level and counts frame-perfect candidate gaps at 24, 60, 80, 120 and 240 FPS.",
-	"dependencies": [
 		{
 			"id": "geode.node-ids",
 			"version": ">=1.0.0",
