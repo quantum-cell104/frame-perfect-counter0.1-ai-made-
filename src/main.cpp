@@ -68,7 +68,7 @@ class $modify(FPLevelInfoLayer, LevelInfoLayer) {
         } else {
             // Node IDs mod not installed: put our own menu on the left edge
             auto winSize = CCDirector::sharedDirector()->getWinSize();
-            auto menu = CCMenu::create();
+            auto actionmenu = CCMenu::create();
             menu->setPosition({30.f, winSize.height / 2.f});
             menu->addChild(btn);
             this->addChild(menu);
